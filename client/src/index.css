@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800;900&family=Nunito:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* ── Custom Theme Tokens ──────────────────────────────────── */
+@theme {
+  --color-orange: #F7941D;
+  --color-orange-dark: #d97b0e;
+  --color-orange-light: #fbb24b;
+  --color-green: #3CB043;
+  --color-green-dark: #2d8a35;
+  --color-charcoal: #1A1A1A;
+  --color-offwhite: #FDF6EC;
+  --color-cream: #fef3e2;
+
+  --font-display: 'Baloo 2', cursive;
+  --font-body: 'Nunito', sans-serif;
+}
+
+/* ── Base Styles ──────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #FDF6EC;
+  color: #1A1A1A;
+  overflow-x: hidden;
+}
+
+/* ── Scrollbar Styling ────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FDF6EC;
+}
+::-webkit-scrollbar-thumb {
+  background: #F7941D;
+  border-radius: 3px;
+}
+
+/* ── Utility Classes ──────────────────────────────────────── */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.section-padding {
+  padding: 5rem 0;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding: 6rem 0;
+  }
+}
+
+/* ── Bulletproof centered container ──────────────────────── */
+.container-center {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.container-center-sm {
+  width: 100%;
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .container-center,
+  .container-center-sm {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-center,
+  .container-center-sm {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+/* ── Lightbox overrides ───────────────────────────────────── */
+.yarl__root {
+  --yarl__color_backdrop: rgba(26, 26, 26, 0.95);
+}
